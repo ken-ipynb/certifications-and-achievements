@@ -17,6 +17,7 @@ A collection of my certifications, workshops, hackathons, and achievements in **
 * 💻 **NexHack 2.0** – National-Level Hackathon
 * 🤖 **Getting Started with Artificial Intelligence** – IBM SkillsBuild
 * 🧠 **AI & Machine Learning Internship** – InAmigos Foundation
+* 🚀 **AI / Machine Learning Internship** – Nexvia Technologies
 
 ---
 
@@ -99,6 +100,16 @@ Participated in this national-level **36-hour hackathon**, organized by NexVerse
 ### 📊 Deloitte Data Analytics Virtual Experience Program
 
 ![Deloitte Certificate](./Deloitte%20certificate.jpg)
+
+---
+
+### 🚀 AI / Machine Learning Internship — Nexvia Technologies
+
+**Duration:** October 30 – November 30, 2026
+
+Successfully completed an AI / Machine Learning Internship at Nexvia Technologies, gaining practical exposure to real-world technology projects, engineering workflows, tools, collaboration, and professional practices.
+
+![Nexvia AI/ML Internship Certificate](./Pradeep_Pandey_Nexvia_AI_ML_Internship_Certificate.png)
 
 ---
 
